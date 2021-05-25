@@ -16,10 +16,15 @@
 |13.|Should the crusher be electric driven?|The crusher should be electric driven.|Constraint( C)|
 |14.|Do have any limitations regarding the electricity supply?|The crusher should not take more than 24V.|Constraint( C)|
 |15.|Do you want the cup size specifier button?|Let it have a cup size specifier button.|Constraint( C)|
-|16.|Do you want a specefic frequency for the crusher?|The crusher should crush atleast 2 cups per minute.|Constraint( C)
+|16.|Do you want a specific frequency for the crusher?|The crusher should crush atleast 2 cups per minute.|Constraint( C)
 |17.|Are you specific about the material of the machine?|Yes, the crusher should be made up of plastic material.|Constraint( C)|
 |18.|How many cups the crusher should crush per crush?|The crusher should crush a single cup per crush.|Constraint( C)|
 |19.|How do you want to get Alert on Action completion?|I want a Alarm or a buzzer.|Function(F)
 |20.|How do you want process the crushed cans?|I want the crusher to send the crushed cans to recycling bins.|Function(F)|
+
+## Problem Definition by Objectives`:
+## Problem Definition by Constraints:
+## Problem Definition by Functions:
+# FINAL PROBLEM DEFINITION:
 
 
