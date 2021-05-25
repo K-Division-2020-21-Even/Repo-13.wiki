@@ -14,3 +14,6 @@ You can easily control linear actuators using a simple H-bridge circuit — put 
 |5.Male/Male Jumper wires|
 |6.Female DC power adapter|
 |7.12V/29A power supply|
+# References
+https://create.arduino.cc/projecthub/simon-monk/crush-cans-with-an-arduino-powered-arm-2c90a7
+https://nevonprojects.com/automatic-pneumatic-powered-can-crusher-machine/
