@@ -1,1 +1,2 @@
-AUTOMATIC CUP CRUSHER MACHINE
+## AUTOMATIC CUP CRUSHER MACHINE
+A cafeteria/canteen is planning to dispose of its used cups to a disposal unit by crushing the cups to minimize the size of the cups during transportation,  design an automatic machine for the same.
