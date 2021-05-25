@@ -1,4 +1,4 @@
-|roll no|student name|student USN|
+|Roll no|Student name|Student USN|
 |-------|------------|-----------|
 |1131|Sanskruti|01FE20BEC095|
 |1138|Sanjaya|01FE20BEC115|
