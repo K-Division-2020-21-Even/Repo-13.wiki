@@ -23,7 +23,7 @@
 |20.|How do you want process the crushed cups?|I want the crusher to send the crushed cups to recycling bins.|Function(F)|
 
 ## 1.1 Objectives
-| serial no.|Objectives|
+| Serial No.|Objectives|
 |-----------|----------|
 |1|machine should crush the cups and resize them to minimum size|
 |2|machine should be semi automatic|
@@ -31,23 +31,23 @@
 |4|machine should be user centric in nature|
 ### Problem definition 1.1
 Design a semi automatic cup crushing machine which can crush the cups to minimum size, easily portable, good looking and it must be user centric in nature.
-## 1.2 constraints
+## 1.2 Constraints
 
-|serial no|constraints|
+|Serial No|Constraints|
 |---------|-----------|
 |1| it should work for atleast 4 hours|
 |2|dimensions= 2 ft X 2 ft X 2ft
 |3|weight should not exceed 5kg|
 |4| crusher should crush atleast 2 cups per minute|
 |5|crusher should not take more than 24V|
-### problem defination 1.2
+### Problem Definition 1.2
 Design a semi automatic cup crushing machine which can crush the cups to minimum size, easily portable, good looking and it must be user centric in nature,machine should work for atleast 4 hours,have a dimension of 2 ft X 2 ft X 2ft,weight of machine should not exceed more than 5kg and should not take more than 24v and the crusher should crush atleast 2 cups per minute.
-## 1.3 functions
-|serial no,|functions|
+## 1.3 Functions
+|Serial no|Functions|
 |----------|---------|
 |1|crusher to send the crushed cups to recycling bin|
-|2|it should give the alaram or buzzer after the completion of action|
-### problem defination 1.3
-Design a semi automatic cup crushing machine which can crush the cups to minimum size, easily portable, good looking and it must be user centric in nature,machine should work for atleast 4 hours,have a dimension of 2 ft X 2 ft X 2ft,weight of machine should not exceed more than 5kg and should not take more than 24v and the crusher should crush atleast 2 cups per minute, the crusher should be able to send the crushed cups to recycling bin and should give the alaram or buzzer after the completion of action.
+|2|it should give the alarm or buzzer after the completion of action|
+### Problem Definition 1.3
+Design a semi automatic cup crushing machine which can crush the cups to minimum size, easily portable, good looking and it must be user centric in nature,machine should work for atleast 4 hours,have a dimension of 2 ft X 2 ft X 2ft,weight of machine should not exceed more than 5kg and should not take more than 24v and the crusher should crush atleast 2 cups per minute, the crusher should be able to send the crushed cups to recycling bin and should give the alarm or buzzer after the completion of action.
 
 
