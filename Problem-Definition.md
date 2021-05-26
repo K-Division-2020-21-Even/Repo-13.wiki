@@ -48,6 +48,7 @@ Design a semi automatic cup crushing machine which can crush the cups to minimum
 |1|Crusher to send the crushed cups to recycling bin|
 |2|It should give the alarm or buzzer after the completion of action|
 ### Problem Definition 1.3
-Design a semi automatic cup crushing machine which can crush the cups to minimum size, easily portable, good looking and it must be user centric in nature,machine should work for atleast 4 hours,have a dimension of 2 ft X 2 ft X 2ft,weight of machine should not exceed more than 5kg and should not take more than 24v and the crusher should crush atleast 2 cups per minute, the crusher should be able to send the crushed cups to recycling bin and should give the alarm or buzzer after the completion of action.
+Team 13 -
+Design a semi automatic cup crushing machine which can crush the cups to minimum size, easily portable, good looking and it must be user centric in nature,machine should work for atleast 4 hours,have a dimension of 2 ft X 2 ft X 2ft,weight of machine should not exceed more than 5kg, should cost within Rs.4000 and should not take more than 24v and the crusher should crush atleast 2 cups per minute, the crusher should be able to send the crushed cups to recycling bin and should give the alarm or buzzer after the completion of action.
 
 
