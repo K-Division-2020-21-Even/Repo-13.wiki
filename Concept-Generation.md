@@ -1,4 +1,4 @@
-# FUNCTION TREE
+# 4.1 FUNCTION TREE
 ## AUTOMATIC CUP CRUSHER MACHINE
 |Moving the cups|Crushing the cups|Manifestation|Collecting the crushed cups|
 |---------------|-----------------|-------------|---------------------------|
