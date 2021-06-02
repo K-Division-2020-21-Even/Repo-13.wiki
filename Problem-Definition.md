@@ -37,7 +37,7 @@ Design a semi automatic cup crushing machine which can crush the cups to minimum
 |---------|-----------|
 |1|It should work for atleast 4 hours|
 |2|Dimensions= 2 ft X 2 ft X 2ft
-|3|Deight should not exceed 5kg|
+|3|Weight should not exceed 5kg|
 |4|Crusher should crush atleast 2 cups per minute|
 |5|Crusher should not take more than 24V|
 ### Problem Definition 1.2
